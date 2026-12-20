@@ -1,4 +1,8 @@
-"""Entry for The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze."""
+"""Entry for The Funniest One-Line Text From Your Alarm Clock After the Fifth Snooze.
+
+Revision note: the deadpan punchline stays last — the clock has already
+drafted the traffic excuse before revealing the 12-minute walk.
+"""
 
 import os
 
